@@ -4,7 +4,10 @@ A language for machines, not humans.
 
 It is heavily inspired by Flare programming language, but it is currently much much simpler.
 # Features
-## Reflective
+* basic control flow - if
+
+# Design
+## [Reflective](https://rosettacode.org/wiki/Category:Programming_paradigm/Reflective)
 * able to observe and change own code (at runtime)
 ## "annotative"
 Interpreter/JIT back ends ignore unknown programming constructs.
