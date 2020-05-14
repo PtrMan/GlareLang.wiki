@@ -1,4 +1,8 @@
-Glare Programming language
+Glare Programming language.
+
+A language for machines, not humans.
+
+It is heavily inspired by Flare programming language, but it is currently much much simpler.
 # Features
 ## Reflective
 * able to observe and change own code (at runtime)
