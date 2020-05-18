@@ -8,8 +8,7 @@ It is heavily inspired by [Flare](Flare) programming language, but it is current
 
 # Design
 ## [Reflective](https://rosettacode.org/wiki/Category:Programming_paradigm/Reflective)
-* able to observe and change own code (at runtime)
-* See also Multi Stage programming" paradigm
+* able to observe and change own code (at (runtime)[https://en.m.wikipedia.org/wiki/Self-modifying_code]
 ## "annotative"
 Interpreter/JIT back ends ignore unknown programming constructs.
 Allows to annotate any part of data/code with anything (at runtime)
